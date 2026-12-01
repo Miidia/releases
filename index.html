@@ -733,6 +733,13 @@
     .faq-list li {
       padding-left: 4px;
     }
+    .faq-box + .faq-box {
+      margin-top: 16px;
+    }
+    .faq-text {
+      color: var(--muted);
+      font-size: 15px;
+    }
 
     /* --- FOOTER --- */
     footer {
@@ -1114,6 +1121,10 @@
           <li data-i18n="faq_a1_4">Caso ainda não funcione após todas as verificações acima, é provável que o aparelho celular não seja compatível.</li>
         </ol>
       </div>
+      <div class="faq-box">
+        <h3 data-i18n="faq_q2">O que o app coleta do meu celular?</h3>
+        <p class="faq-text" data-i18n="faq_a2">Só dados técnicos do aparelho (marca, modelo, versão do Android e do sistema), usados para mapear celulares compatíveis e disponibilizar novas versões do app compatíveis com seu dispositivo. Não coletamos dados pessoais, contas e nem históricos.</p>
+      </div>
     </section>
   </main>
 
@@ -1219,6 +1230,8 @@
         faq_a1_2: "Se não aparecer na lista, desinstale completamente o aplicativo do celular e reinstale seguindo o processo de instalação passo a passo (Passos 1 a 15) com cautela e atenção aos detalhes.",
         faq_a1_3: "Se mesmo assim não funcionar, verifique se o sistema do seu dispositivo está atualizado: em aparelhos Samsung, garanta que esteja usando a One UI 8.5 ou superior (não funciona na 8.0 ou inferior); em outras marcas, garanta que o sistema esteja na versão mais recente.",
         faq_a1_4: "Caso ainda não funcione após todas as verificações acima, é provável que o aparelho celular não seja compatível.",
+        faq_q2: "O que o app coleta do meu celular?",
+        faq_a2: "Só dados técnicos do aparelho (marca, modelo, versão do Android e do sistema), usados para mapear celulares compatíveis e disponibilizar novas versões do app compatíveis com seu dispositivo. Não coletamos dados pessoais, contas e nem históricos.",
         footer_sub: "Navegador de mídia para Android Auto · Português · English · Español"
       },
       en: {
@@ -1311,6 +1324,8 @@
         faq_a1_2: "If it does not appear in the list, completely uninstall the app from your phone and reinstall it following the step-by-step installation guide (Steps 1 to 15) carefully and paying close attention to every detail.",
         faq_a1_3: "If it still does not work, check whether your device software is up to date: on Samsung phones, make sure you are running One UI 8.5 or higher (8.0 and lower are not supported); on other brands, ensure the system is updated to the latest version.",
         faq_a1_4: "If it still does not work after all checks above, your phone is likely not compatible.",
+        faq_q2: "What does the app collect from my phone?",
+        faq_a2: "Only technical device data (brand, model, Android and system version), used to map compatible phones and to make new app versions compatible with your device available. We do not collect personal data, accounts or history.",
         footer_sub: "Media browser for Android Auto · Português · English · Español"
       },
       es: {
@@ -1403,6 +1418,8 @@
         faq_a1_2: "Si no aparece en la lista, desinstala por completo la aplicación del móvil y vuelve a instalarla siguiendo el proceso de instalación paso a paso (Pasos 1 a 15) con precaución y atención a los detalles.",
         faq_a1_3: "Si aun así no funciona, comprueba que tu dispositivo esté actualizado: en móviles Samsung, asegúrate de usar One UI 8.5 o superior (no funciona en 8.0 o inferior); en otras marcas, asegúrate de tener la última actualización del sistema.",
         faq_a1_4: "Si sigue sin funcionar tras todas las comprobaciones anteriores, es probable que tu teléfono no sea compatible.",
+        faq_q2: "¿Qué recopila la app de mi celular?",
+        faq_a2: "Solo datos técnicos del dispositivo (marca, modelo, versión de Android y del sistema), usados para mapear los celulares compatibles y ofrecer nuevas versiones de la app compatibles con tu dispositivo. No recopilamos datos personales, cuentas ni historiales.",
         footer_sub: "Navegador multimedia para Android Auto · Português · English · Español"
       }
     };

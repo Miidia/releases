@@ -1,6 +1,6 @@
 {
-  "versionCode": 29,
-  "versionName": "1.14.1",
-  "apkUrl": "https://github.com/Miidia/releases/releases/download/v1.14.1/miidia.apk",
-  "notes": "Versão 1.14.1 — Player e botões de mídia reposicionados no visual Cluster."
+  "versionCode": 36,
+  "versionName": "1.15.0",
+  "apkUrl": "https://github.com/Miidia/releases/releases/download/v1.15.0/miidia.apk",
+  "notes": "Versão 1.15.0 — Compra da licença via Pix no app e aviso de novas versões disponíveis compatíveis com seu dispositivo."
 }

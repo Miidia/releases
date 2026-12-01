@@ -8,7 +8,7 @@
 
 <br />
 
-[![Download APK](https://img.shields.io/badge/⬇_Baixar_Última_Versão_(miidia.apk)-v1.14.1-7C3AED?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Miidia/releases/releases/latest/download/miidia.apk)
+[![Download APK](https://img.shields.io/badge/⬇_Baixar_Última_Versão_(miidia.apk)-v1.15.0-7C3AED?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Miidia/releases/releases/latest/download/miidia.apk)
 [![All Releases](https://img.shields.io/badge/Versões-Releases-4F46E5?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Miidia/releases/releases)
 [![Free Trial](https://img.shields.io/badge/Teste_Grátis-7_Dias-10B981?style=for-the-badge)](#)
 [![Languages](https://img.shields.io/badge/Idiomas-PT_·_EN_·_ES-3B82F6?style=for-the-badge)](#)
@@ -167,7 +167,7 @@ Você **não precisa de computador, ADB, Shizuku nem Root**. Siga os **15 passos
 - **7 Dias de Teste Grátis:** O período de avaliação gratuita de **7 dias** começa automaticamente na primeira vez que o aplicativo se conecta. Reinstalar ou atualizar o app não reinicia nem perde o seu período de teste.
 - **Funcionamento Offline:** Após verificado, o app funciona mesmo sem sinal de internet na estrada (até 24h em modo avaliação e até **7 dias offline** com licença ativa, renovando automaticamente sempre que houver conexão).
 - **Como Desbloquear / Comprar Licença:**
-  No aplicativo do celular, abra a aba **Desbloquear / Licença** na barra inferior e toque em **Comprar licença** para ver os canais oficiais de atendimento (**E-mail** e **Telegram**), ou toque em **Ativar ou restaurar licença** caso já possua sua chave `MIID-XXXX-XXXX-XXXX-XXXX`.
+  No app, abra a aba **Licença** na barra inferior e toque em **Comprar licença** para pagar via **Pix** direto no app — a licença é liberada na hora. Se você já tem sua chave `MIID-XXXX-XXXX-XXXX-XXXX`, toque em **Ativar ou restaurar licença**.
 
 ---
 
@@ -185,6 +185,14 @@ Siga estas verificações na ordem abaixo:
    - **Aparelhos Samsung:** Certifique-se de que o dispositivo esteja rodando a **One UI 8.5 ou superior** (o app não funciona em One UI 8.0 ou inferior).
    - **Outras marcas:** Garanta que o software do aparelho esteja na versão mais recente disponível.
 4. **Compatibilidade do modelo:** Caso todas as etapas acima tenham sido seguidas em um aparelho atualizado e o aplicativo ainda não funcione, é provável que o seu celular não seja compatível.
+
+</details>
+
+<details>
+<summary><b>O que o app coleta do meu celular?</b></summary>
+<br />
+
+Só dados técnicos do aparelho (marca, modelo, versão do Android e do sistema), usados para mapear celulares compatíveis e disponibilizar novas versões do app compatíveis com seu dispositivo. Não coletamos dados pessoais, contas e nem históricos.
 
 </details>
 
@@ -261,7 +269,7 @@ You **do not need a computer, ADB, Shizuku, or Root**. Carefully follow the **15
 - **7-Day Free Trial:** Your **7-day free trial** starts automatically the first time the app connects. Reinstalling or updating the app will not reset or lose your trial period.
 - **Offline Grace Period:** Once verified, the app continues working even without internet on the road (up to 24h in trial mode and up to **7 days offline** with an active license, automatically refreshing whenever connected).
 - **How to Unlock / Purchase a License:**
-  In the phone app, open the **Unlock / License** tab on the bottom bar and tap **Buy license** for official contact channels (**Email** and **Telegram**), or tap **Activate or restore license** if you already have your `MIID-XXXX-XXXX-XXXX-XXXX` key.
+  In the app, open the **License** tab on the bottom bar and tap **Buy license** to pay via **Pix** right in the app — the license is unlocked instantly. If you already have your `MIID-XXXX-XXXX-XXXX-XXXX` key, tap **Activate or restore license**.
 
 ---
 
@@ -279,6 +287,14 @@ Please follow these steps in order:
    - **Samsung devices:** Make sure your phone is running **One UI 8.5 or higher** (One UI 8.0 and lower are not supported).
    - **Other brands:** Ensure your device is updated to the latest available system version.
 4. **Device compatibility:** If you have followed all the steps above on an up-to-date device and it still does not work, your phone model is likely not compatible.
+
+</details>
+
+<details>
+<summary><b>What does the app collect from my phone?</b></summary>
+<br />
+
+Only technical device data (brand, model, Android and system version), used to map compatible phones and to make new app versions compatible with your device available. We do not collect personal data, accounts or history.
 
 </details>
 
@@ -355,7 +371,7 @@ Please follow these steps in order:
 - **7 Días de Prueba Gratis:** El período de prueba gratuita de **7 días** comienza automáticamente la primera vez que se conecta la aplicación. Reinstalar o actualizar la app no reinicia ni pierde tu período de prueba.
 - **Funcionamiento Sin Conexión:** Una vez verificada, la app funciona incluso sin señal de internet en carretera (hasta 24h en modo prueba y hasta **7 días sin conexión** con licencia activa, renovándose automáticamente al conectarse).
 - **Cómo Desbloquear / Comprar Licencia:**
-  En la aplicación del móvil, abre la pestaña **Desbloquear / Licencia** en la barra inferior y toca **Comprar licencia** para ver los canales oficiales de atención (**Correo** y **Telegram**), o toca **Activar o restaurar licencia** si ya tienes tu clave `MIID-XXXX-XXXX-XXXX-XXXX`.
+  En la app, abre la pestaña **Licencia** en la barra inferior y toca **Comprar licencia** para pagar vía **Pix** directamente en la app — la licencia se libera al instante. Si ya tienes tu clave `MIID-XXXX-XXXX-XXXX-XXXX`, toca **Activar o restaurar licencia**.
 
 ---
 
@@ -373,6 +389,14 @@ Sigue estas comprobaciones en orden:
    - **Dispositivos Samsung:** Asegúrate de contar con **One UI 8.5 o superior** (la app no funciona en One UI 8.0 o inferior).
    - **Otras marcas:** Asegúrate de tener instalada la versión más reciente del sistema.
 4. **Compatibilidad del dispositivo:** Si has seguido todos los pasos anteriores en un dispositivo actualizado y aún no funciona, es probable que tu teléfono no sea compatible.
+
+</details>
+
+<details>
+<summary><b>¿Qué recopila la app de mi celular?</b></summary>
+<br />
+
+Solo datos técnicos del dispositivo (marca, modelo, versión de Android y del sistema), usados para mapear los celulares compatibles y ofrecer nuevas versiones de la app compatibles con tu dispositivo. No recopilamos datos personales, cuentas ni historiales.
 
 </details>
 
