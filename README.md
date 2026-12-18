@@ -8,7 +8,7 @@
 
 <br />
 
-[![Download APK](https://img.shields.io/badge/⬇_Baixar_Última_Versão_(miidia.apk)-v1.15.0-7C3AED?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Miidia/releases/releases/latest/download/miidia.apk)
+[![Download APK](https://img.shields.io/badge/⬇_Baixar_Última_Versão_(miidia.apk)-v1.16.0-7C3AED?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Miidia/releases/releases/latest/download/miidia.apk)
 [![All Releases](https://img.shields.io/badge/Versões-Releases-4F46E5?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Miidia/releases/releases)
 [![Free Trial](https://img.shields.io/badge/Teste_Grátis-7_Dias-10B981?style=for-the-badge)](#)
 [![Languages](https://img.shields.io/badge/Idiomas-PT_·_EN_·_ES-3B82F6?style=for-the-badge)](#)
@@ -47,9 +47,10 @@
 
 | Dispositivo / Sistema | Status | Observações |
 | :--- | :--- | :--- |
-| **Samsung com One UI 8.5+** | ✅ **Totalmente Compatível** | Amplamente testado e homologado em dispositivos Samsung atualizados com **One UI 8.5 ou superior**. |
-| **Samsung com One UI 8.0 ou inferior** | ❌ **Incompatível** | O aplicativo **não funciona** em aparelhos Samsung rodando One UI 8.0 ou versões anteriores. |
-| **Outras marcas Android** | ⚠️ **Não Homologado (Teste Livre)** | Ainda não foi testado oficialmente em outras marcas, portanto não há garantia prévia de funcionamento. No entanto, você pode **instalar e testar gratuitamente por 7 dias** seguindo exatamente o mesmo processo de instalação abaixo. |
+| **Samsung com One UI 8.5+** | ✅ **Totalmente Compatível** | Ativação automática na primeira abertura (botão **Ativar**). |
+| **Xiaomi / Redmi / POCO e Motorola** | ✅ **Compatível com ativação via ADB** | Testado com a Ativação pela Depuração sem fio (Android 11+), feita no próprio app, sem computador. Mais detalhes no FAQ: [O Miidia mostra o cartão vermelho de incompatível. Tem como resolver?](#faq-cartao-vermelho) |
+| **Samsung com One UI 8.0 ou inferior e outras marcas** | ⚠️ **Não Homologado · Teste Grátis (7 Dias)** | Teste grátis: se aparecer o cartão vermelho, use a Ativação pela Depuração sem fio (Android 11+). |
+| **Android 10 ou inferior** | ❌ **Incompatível** | A ativação via ADB exige Android 11 ou mais novo. |
 
 ---
 
@@ -182,9 +183,24 @@ Siga estas verificações na ordem abaixo:
 1. **Verifique o Acesso Rápido do Android Auto:** No seu celular, abra as configurações do **Android Auto** e procure a opção **Personalizar acesso rápido** (*Personalizar inicializador*). Se o **Miidia** estiver na lista mas desmarcado, habilite-o e reconecte o celular ao veículo.
 2. **Refaça a instalação com atenção aos detalhes:** Caso o Miidia não apareça na lista do Android Auto, **desinstale completamente o aplicativo** do celular e instale novamente seguindo o **processo de instalação passo a passo (Passos 1 a 15)** com cautela e atenção a cada detalhe — especialmente a etapa de ativação e atualização nos passos 8 a 14.
 3. **Verifique a versão do sistema do aparelho:** Se mesmo após reinstalar com atenção o aplicativo não aparecer, verifique se o sistema do seu celular está atualizado:
-   - **Aparelhos Samsung:** Certifique-se de que o dispositivo esteja rodando a **One UI 8.5 ou superior** (o app não funciona em One UI 8.0 ou inferior).
+   - **Aparelhos Samsung:** Certifique-se de que o dispositivo esteja rodando a **One UI 8.5 ou superior** (na One UI 8.0 ou inferior, use a ativação pela Depuração sem fio, explicada na pergunta abaixo).
    - **Outras marcas:** Garanta que o software do aparelho esteja na versão mais recente disponível.
-4. **Compatibilidade do modelo:** Caso todas as etapas acima tenham sido seguidas em um aparelho atualizado e o aplicativo ainda não funcione, é provável que o seu celular não seja compatível.
+4. **Ativação pela Depuração sem fio:** Caso ainda não funcione, veja abaixo a [ativação pela Depuração sem fio](#faq-cartao-vermelho) antes de concluir que o celular não é compatível.
+
+</details>
+
+<a id="faq-cartao-vermelho"></a>
+<details>
+<summary><b>O Miidia mostra o cartão vermelho de incompatível. Tem como resolver?</b></summary>
+<br />
+
+Na maioria dos celulares com **Android 11 ou mais novo**, sim. A partir da versão **1.16.0**, toque no cartão vermelho para abrir a **Ativação pela Depuração sem fio**: o próprio Miidia conclui a ativação, sem computador e sem outros apps.
+
+- **O celular precisa estar conectado a uma rede Wi-Fi qualquer.**
+- São 3 passos, cada um com um vídeo curto no app: ativar as **Opções do desenvolvedor**, **parear** o Miidia (só uma vez) e tocar em **Ativar**.
+- Depois de ativado, você pode desligar a Depuração sem fio.
+
+Se você está numa versão antiga, baixe a mais nova pelo botão de download acima e instale por cima. Se mesmo após a ativação o cartão continuar vermelho, o celular não é compatível.
 
 </details>
 
@@ -236,9 +252,10 @@ Só dados técnicos do aparelho (marca, modelo, versão do Android e do sistema)
 
 | Device / OS Version | Status | Details |
 | :--- | :--- | :--- |
-| **Samsung with One UI 8.5+** | ✅ **Fully Compatible** | Extensively tested and verified on Samsung devices running **One UI 8.5 or newer**. |
-| **Samsung with One UI 8.0 or lower** | ❌ **Not Supported** | Does **not** work on Samsung devices running One UI 8.0 or earlier versions. |
-| **Other Android Brands** | ⚠️ **Untested (Free to Try)** | Not officially tested on other Android manufacturers, so compatibility cannot be guaranteed. However, you can **install and test it with the 7-day free trial** following the exact same installation steps. |
+| **Samsung with One UI 8.5+** | ✅ **Fully Compatible** | Automatic activation on first launch (**Activate** button). |
+| **Xiaomi / Redmi / POCO and Motorola** | ✅ **Compatible with ADB activation** | Tested with the Wireless debugging activation (Android 11+), done inside the app, no computer needed. More details in the FAQ: [Miidia shows the red "not compatible" card. Can it be fixed?](#faq-red-card) |
+| **Samsung with One UI 8.0 or lower and other brands** | ⚠️ **Untested · Free Trial (7 Days)** | Free trial: if the red card shows up, use the Wireless debugging activation (Android 11+). |
+| **Android 10 or lower** | ❌ **Not Supported** | The ADB activation requires Android 11 or newer. |
 
 ---
 
@@ -284,9 +301,24 @@ Please follow these steps in order:
 1. **Check Android Auto Launcher Customization:** Open **Android Auto** settings on your phone and look for **Customize launcher** (*Personalizar acesso rápido*). If **Miidia** appears on the list unchecked, enable it and reconnect your phone to the car.
 2. **Reinstall carefully step by step:** If Miidia does not appear in the Android Auto list, **completely uninstall the app** from your phone and reinstall it following the **15-step installation guide** carefully and paying close attention to every detail (especially the activation and update steps 8–14).
 3. **Check your phone's software version:** If it still does not appear after a careful reinstall, check whether your device software is up to date:
-   - **Samsung devices:** Make sure your phone is running **One UI 8.5 or higher** (One UI 8.0 and lower are not supported).
+   - **Samsung devices:** Make sure your phone is running **One UI 8.5 or higher** (on One UI 8.0 and lower, use the Wireless debugging activation explained in the question below).
    - **Other brands:** Ensure your device is updated to the latest available system version.
-4. **Device compatibility:** If you have followed all the steps above on an up-to-date device and it still does not work, your phone model is likely not compatible.
+4. **Wireless debugging activation:** If it still does not work, see the [Wireless debugging activation](#faq-red-card) below before concluding that your phone is not compatible.
+
+</details>
+
+<a id="faq-red-card"></a>
+<details>
+<summary><b>Miidia shows the red "not compatible" card. Can it be fixed?</b></summary>
+<br />
+
+On most phones with **Android 11 or newer**, yes. Starting with version **1.16.0**, tap the red card to open the **Wireless debugging activation**: Miidia completes the activation by itself, with no computer and no other apps.
+
+- **The phone must be connected to any Wi-Fi network.**
+- There are 3 steps, each with a short video in the app: turn on **Developer options**, **pair** Miidia (only once) and tap **Activate**.
+- Once activated, you can turn Wireless debugging off.
+
+If you are on an older version, download the latest one with the download button above and install it over the current one. If the card is still red after the activation, the phone is not compatible.
 
 </details>
 
@@ -338,9 +370,10 @@ Only technical device data (brand, model, Android and system version), used to m
 
 | Dispositivo / Sistema | Estado | Detalles |
 | :--- | :--- | :--- |
-| **Samsung con One UI 8.5+** | ✅ **Totalmente Compatible** | Ampliamente probado y verificado en dispositivos Samsung con **One UI 8.5 o superior**. |
-| **Samsung con One UI 8.0 o inferior** | ❌ **Incompatible** | La aplicación **no funciona** en dispositivos Samsung con One UI 8.0 o versiones anteriores. |
-| **Otras marcas Android** | ⚠️ **No Homologado (Prueba Libre)** | No ha sido probado oficialmente en otros fabricantes, por lo que no se garantiza su funcionamiento. Sin embargo, puedes **instalarlo y probarlo gratis durante 7 días** siguiendo exactamente el mismo proceso de instalación. |
+| **Samsung con One UI 8.5+** | ✅ **Totalmente Compatible** | Activación automática en la primera apertura (botón **Activar**). |
+| **Xiaomi / Redmi / POCO y Motorola** | ✅ **Compatible con activación vía ADB** | Probado con la Activación por Depuración inalámbrica (Android 11+), hecha en la propia app, sin computadora. Más detalles en el FAQ: [Miidia muestra la tarjeta roja de incompatible. ¿Tiene solución?](#faq-tarjeta-roja) |
+| **Samsung con One UI 8.0 o inferior y otras marcas** | ⚠️ **No Homologado · Prueba Gratis (7 Días)** | Prueba gratis: si aparece la tarjeta roja, usa la Activación por Depuración inalámbrica (Android 11+). |
+| **Android 10 o inferior** | ❌ **Incompatible** | La activación vía ADB requiere Android 11 o más reciente. |
 
 ---
 
@@ -386,9 +419,24 @@ Sigue estas comprobaciones en orden:
 1. **Revisa el Acceso Rápido de Android Auto:** En tu móvil, abre los ajustes de **Android Auto** y busca la opción **Personalizar acceso rápido** (*Personalizar iniciador*). Si **Miidia** aparece en la lista desmarcado, actívalo y vuelve a conectar el teléfono al coche.
 2. **Reinstala con atención a cada detalle:** Si Miidia no aparece en la lista de Android Auto, **desinstala por completo la aplicación** del móvil y vuelve a instalarla siguiendo el **proceso de instalación paso a paso (Pasos 1 a 15)** con precaución y atención a cada detalle (especialmente los pasos de activación y actualización del 8 al 14).
 3. **Comprueba la versión del sistema del dispositivo:** Si tras reinstalar con cuidado sigue sin aparecer, verifica que tu móvil esté actualizado:
-   - **Dispositivos Samsung:** Asegúrate de contar con **One UI 8.5 o superior** (la app no funciona en One UI 8.0 o inferior).
+   - **Dispositivos Samsung:** Asegúrate de contar con **One UI 8.5 o superior** (en One UI 8.0 o inferior, usa la activación por Depuración inalámbrica, explicada en la pregunta de abajo).
    - **Otras marcas:** Asegúrate de tener instalada la versión más reciente del sistema.
-4. **Compatibilidad del dispositivo:** Si has seguido todos los pasos anteriores en un dispositivo actualizado y aún no funciona, es probable que tu teléfono no sea compatible.
+4. **Activación por Depuración inalámbrica:** Si aún no funciona, consulta abajo la [activación por Depuración inalámbrica](#faq-tarjeta-roja) antes de concluir que tu teléfono no es compatible.
+
+</details>
+
+<a id="faq-tarjeta-roja"></a>
+<details>
+<summary><b>Miidia muestra la tarjeta roja de incompatible. ¿Tiene solución?</b></summary>
+<br />
+
+En la mayoría de los celulares con **Android 11 o más reciente**, sí. A partir de la versión **1.16.0**, toca la tarjeta roja para abrir la **Activación por Depuración inalámbrica**: el propio Miidia completa la activación, sin computadora y sin otras apps.
+
+- **El celular debe estar conectado a cualquier red Wi-Fi.**
+- Son 3 pasos, cada uno con un video corto en la app: activar las **Opciones de desarrollador**, **vincular** Miidia (solo una vez) y tocar **Activar**.
+- Una vez activado, puedes desactivar la Depuración inalámbrica.
+
+Si tienes una versión anterior, descarga la más reciente con el botón de descarga de arriba e instálala encima. Si la tarjeta sigue roja después de la activación, el celular no es compatible.
 
 </details>
 

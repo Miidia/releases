@@ -665,7 +665,7 @@
     /* --- COMPATIBILITY & FAQ --- */
     .compat-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
       gap: 18px;
     }
     .compat-card {
@@ -735,6 +735,22 @@
     }
     .faq-box + .faq-box {
       margin-top: 16px;
+    }
+    .faq-box[id] {
+      scroll-margin-top: 96px;
+    }
+    .faq-box .faq-text + .faq-list,
+    .faq-box .faq-list + .faq-text {
+      margin-top: 14px;
+    }
+    .faq-list strong {
+      color: var(--text);
+    }
+    .compat-link {
+      color: var(--accent);
+      font-size: 14.5px;
+      text-decoration: underline;
+      text-underline-offset: 3px;
     }
     .faq-text {
       color: var(--muted);
@@ -974,17 +990,23 @@
         <div class="compat-card">
           <span class="compat-badge ok" data-i18n="c1_b">✅ Totalmente Compatível</span>
           <h3 data-i18n="c1_t">Samsung com One UI 8.5+</h3>
-          <p data-i18n="c1_d">Amplamente testado e homologado em dispositivos Samsung atualizados com a One UI 8.5 ou superior.</p>
+          <p data-i18n="c1_d">Ativação automática na primeira abertura (botão Ativar).</p>
         </div>
         <div class="compat-card">
-          <span class="compat-badge no" data-i18n="c2_b">❌ Incompatível</span>
-          <h3 data-i18n="c2_t">Samsung com One UI 8.0 ou inferior</h3>
-          <p data-i18n="c2_d">O aplicativo não funciona em aparelhos Samsung rodando One UI 8.0 ou versões anteriores.</p>
+          <span class="compat-badge ok" data-i18n="c2_b">✅ Compatível com ativação via ADB</span>
+          <h3 data-i18n="c2_t">Xiaomi / Redmi / POCO e Motorola</h3>
+          <p data-i18n="c2_d">Testado com a Ativação pela Depuração sem fio (Android 11+), feita no próprio app, sem computador.</p>
+          <a class="compat-link" href="#faq-red-card" data-i18n="c2_link">Mais detalhes no FAQ: O Miidia mostra o cartão vermelho de incompatível. Tem como resolver?</a>
         </div>
         <div class="compat-card">
           <span class="compat-badge warn" data-i18n="c3_b">⚠️ Não Homologado · Teste Grátis (7 Dias)</span>
-          <h3 data-i18n="c3_t">Outras Marcas Android</h3>
-          <p data-i18n="c3_d">Ainda não testado oficialmente em outros fabricantes (sem garantia prévia de funcionamento), mas pode ser instalado e testado seguindo o mesmo padrão de instalação.</p>
+          <h3 data-i18n="c3_t">Samsung com One UI 8.0 ou inferior e outras marcas</h3>
+          <p data-i18n="c3_d">Teste grátis: se aparecer o cartão vermelho, use a Ativação pela Depuração sem fio (Android 11+).</p>
+        </div>
+        <div class="compat-card">
+          <span class="compat-badge no" data-i18n="c4_b">❌ Incompatível</span>
+          <h3 data-i18n="c4_t">Android 10 ou inferior</h3>
+          <p data-i18n="c4_d">A ativação via ADB exige Android 11 ou mais novo.</p>
         </div>
       </div>
     </section>
@@ -1117,9 +1139,19 @@
         <ol class="faq-list">
           <li data-i18n="faq_a1_1">Abra o Android Auto no celular e procure a opção "Personalizar acesso rápido" (Personalizar inicializador). Se o Miidia aparecer na lista, habilite-o e reconecte ao carro.</li>
           <li data-i18n="faq_a1_2">Se não aparecer na lista, desinstale completamente o aplicativo do celular e reinstale seguindo o processo de instalação passo a passo (Passos 1 a 15) com cautela e atenção aos detalhes.</li>
-          <li data-i18n="faq_a1_3">Se mesmo assim não funcionar, verifique se o sistema do seu dispositivo está atualizado: em aparelhos Samsung, garanta que esteja usando a One UI 8.5 ou superior (não funciona na 8.0 ou inferior); em outras marcas, garanta que o sistema esteja na versão mais recente.</li>
-          <li data-i18n="faq_a1_4">Caso ainda não funcione após todas as verificações acima, é provável que o aparelho celular não seja compatível.</li>
+          <li data-i18n="faq_a1_3">Se mesmo assim não funcionar, verifique se o sistema do seu dispositivo está atualizado: em aparelhos Samsung, garanta que esteja usando a One UI 8.5 ou superior (na 8.0 ou inferior, use a ativação pela Depuração sem fio, explicada na pergunta abaixo); em outras marcas, garanta que o sistema esteja na versão mais recente.</li>
+          <li data-i18n="faq_a1_4">Caso ainda não funcione, veja abaixo a ativação pela Depuração sem fio antes de concluir que o celular não é compatível.</li>
         </ol>
+      </div>
+      <div class="faq-box" id="faq-red-card">
+        <h3 data-i18n="faq_q3">O Miidia mostra o cartão vermelho de incompatível. Tem como resolver?</h3>
+        <p class="faq-text" data-i18n="faq_a3_1">Na maioria dos celulares com Android 11 ou mais novo, sim. A partir da versão 1.16.0, toque no cartão vermelho para abrir a Ativação pela Depuração sem fio: o próprio Miidia conclui a ativação, sem computador e sem outros apps.</p>
+        <ul class="faq-list">
+          <li><strong data-i18n="faq_a3_wifi">O celular precisa estar conectado a uma rede Wi-Fi qualquer.</strong></li>
+          <li data-i18n="faq_a3_steps">São 3 passos, cada um com um vídeo curto no app: ativar as Opções do desenvolvedor, parear o Miidia (só uma vez) e tocar em Ativar.</li>
+          <li data-i18n="faq_a3_off">Depois de ativado, você pode desligar a Depuração sem fio.</li>
+        </ul>
+        <p class="faq-text" data-i18n="faq_a3_2">Se você está numa versão antiga, baixe a mais nova pelo botão de download acima e instale por cima. Se mesmo após a ativação o cartão continuar vermelho, o celular não é compatível.</p>
       </div>
       <div class="faq-box">
         <h3 data-i18n="faq_q2">O que o app coleta do meu celular?</h3>
@@ -1179,13 +1211,17 @@
         comp_sub: "Confira os requisitos e dispositivos homologados antes de realizar a instalação.",
         c1_b: "✅ Totalmente Compatível",
         c1_t: "Samsung com One UI 8.5+",
-        c1_d: "Amplamente testado e homologado em dispositivos Samsung atualizados com a One UI 8.5 ou superior.",
-        c2_b: "❌ Incompatível",
-        c2_t: "Samsung com One UI 8.0 ou inferior",
-        c2_d: "O aplicativo não funciona em aparelhos Samsung rodando One UI 8.0 ou versões anteriores.",
+        c1_d: "Ativação automática na primeira abertura (botão Ativar).",
+        c2_b: "✅ Compatível com ativação via ADB",
+        c2_t: "Xiaomi / Redmi / POCO e Motorola",
+        c2_d: "Testado com a Ativação pela Depuração sem fio (Android 11+), feita no próprio app, sem computador.",
+        c2_link: "Mais detalhes no FAQ: O Miidia mostra o cartão vermelho de incompatível. Tem como resolver?",
         c3_b: "⚠️ Não Homologado · Teste Grátis (7 Dias)",
-        c3_t: "Outras Marcas Android",
-        c3_d: "Ainda não testado oficialmente em outros fabricantes (sem garantia prévia de funcionamento), mas pode ser instalado e testado seguindo o mesmo padrão de instalação.",
+        c3_t: "Samsung com One UI 8.0 ou inferior e outras marcas",
+        c3_d: "Teste grátis: se aparecer o cartão vermelho, use a Ativação pela Depuração sem fio (Android 11+).",
+        c4_b: "❌ Incompatível",
+        c4_t: "Android 10 ou inferior",
+        c4_d: "A ativação via ADB exige Android 11 ou mais novo.",
         inst_title: "Passo a Passo Completo de Instalação (15 Passos)",
         inst_sub: "Você não precisa de computador, ADB, Shizuku nem Root. Siga os 15 passos ilustrados abaixo com atenção (leva menos de 1 minuto!):",
         ph1_badge: "Parte 1 · Passos 1 a 6",
@@ -1228,8 +1264,14 @@
         faq_q1: "Concluí a instalação, mas o Miidia não apareceu no Android Auto do meu carro. O que devo fazer?",
         faq_a1_1: "Abra o Android Auto no celular e procure a opção \"Personalizar acesso rápido\" (Personalizar inicializador). Se o Miidia aparecer na lista, habilite-o e reconecte ao carro.",
         faq_a1_2: "Se não aparecer na lista, desinstale completamente o aplicativo do celular e reinstale seguindo o processo de instalação passo a passo (Passos 1 a 15) com cautela e atenção aos detalhes.",
-        faq_a1_3: "Se mesmo assim não funcionar, verifique se o sistema do seu dispositivo está atualizado: em aparelhos Samsung, garanta que esteja usando a One UI 8.5 ou superior (não funciona na 8.0 ou inferior); em outras marcas, garanta que o sistema esteja na versão mais recente.",
-        faq_a1_4: "Caso ainda não funcione após todas as verificações acima, é provável que o aparelho celular não seja compatível.",
+        faq_a1_3: "Se mesmo assim não funcionar, verifique se o sistema do seu dispositivo está atualizado: em aparelhos Samsung, garanta que esteja usando a One UI 8.5 ou superior (na 8.0 ou inferior, use a ativação pela Depuração sem fio, explicada na pergunta abaixo); em outras marcas, garanta que o sistema esteja na versão mais recente.",
+        faq_a1_4: "Caso ainda não funcione, veja abaixo a ativação pela Depuração sem fio antes de concluir que o celular não é compatível.",
+        faq_q3: "O Miidia mostra o cartão vermelho de incompatível. Tem como resolver?",
+        faq_a3_1: "Na maioria dos celulares com Android 11 ou mais novo, sim. A partir da versão 1.16.0, toque no cartão vermelho para abrir a Ativação pela Depuração sem fio: o próprio Miidia conclui a ativação, sem computador e sem outros apps.",
+        faq_a3_wifi: "O celular precisa estar conectado a uma rede Wi-Fi qualquer.",
+        faq_a3_steps: "São 3 passos, cada um com um vídeo curto no app: ativar as Opções do desenvolvedor, parear o Miidia (só uma vez) e tocar em Ativar.",
+        faq_a3_off: "Depois de ativado, você pode desligar a Depuração sem fio.",
+        faq_a3_2: "Se você está numa versão antiga, baixe a mais nova pelo botão de download acima e instale por cima. Se mesmo após a ativação o cartão continuar vermelho, o celular não é compatível.",
         faq_q2: "O que o app coleta do meu celular?",
         faq_a2: "Só dados técnicos do aparelho (marca, modelo, versão do Android e do sistema), usados para mapear celulares compatíveis e disponibilizar novas versões do app compatíveis com seu dispositivo. Não coletamos dados pessoais, contas e nem históricos.",
         footer_sub: "Navegador de mídia para Android Auto · Português · English · Español"
@@ -1273,13 +1315,17 @@
         comp_sub: "Check the supported devices and system requirements before installing.",
         c1_b: "✅ Fully Compatible",
         c1_t: "Samsung with One UI 8.5+",
-        c1_d: "Extensively tested and verified on Samsung devices running One UI 8.5 or newer.",
-        c2_b: "❌ Not Supported",
-        c2_t: "Samsung with One UI 8.0 or lower",
-        c2_d: "Does not work on Samsung devices running One UI 8.0 or earlier versions.",
+        c1_d: "Automatic activation on first launch (Activate button).",
+        c2_b: "✅ Compatible with ADB activation",
+        c2_t: "Xiaomi / Redmi / POCO and Motorola",
+        c2_d: "Tested with the Wireless debugging activation (Android 11+), done inside the app, no computer needed.",
+        c2_link: "More details in the FAQ: Miidia shows the red \"not compatible\" card. Can it be fixed?",
         c3_b: "⚠️ Untested · 7-Day Free Trial",
-        c3_t: "Other Android Brands",
-        c3_d: "Not officially tested on other Android manufacturers (so compatibility is not guaranteed), but you can install and test it following the exact same installation steps.",
+        c3_t: "Samsung with One UI 8.0 or lower and other brands",
+        c3_d: "Free trial: if the red card shows up, use the Wireless debugging activation (Android 11+).",
+        c4_b: "❌ Not Supported",
+        c4_t: "Android 10 or lower",
+        c4_d: "The ADB activation requires Android 11 or newer.",
         inst_title: "Complete Visual Installation Guide (15 Steps)",
         inst_sub: "You do not need a computer, ADB, Shizuku, or Root. Carefully follow the 15 illustrated steps below (takes under 1 minute!):",
         ph1_badge: "Part 1 · Steps 1 to 6",
@@ -1322,8 +1368,14 @@
         faq_q1: "I completed the installation, but Miidia did not appear on my car's Android Auto screen. What should I do?",
         faq_a1_1: "Open Android Auto on your phone and look for \"Customize launcher\" (Quick access customization). If Miidia appears in the list, enable it and reconnect to your car.",
         faq_a1_2: "If it does not appear in the list, completely uninstall the app from your phone and reinstall it following the step-by-step installation guide (Steps 1 to 15) carefully and paying close attention to every detail.",
-        faq_a1_3: "If it still does not work, check whether your device software is up to date: on Samsung phones, make sure you are running One UI 8.5 or higher (8.0 and lower are not supported); on other brands, ensure the system is updated to the latest version.",
-        faq_a1_4: "If it still does not work after all checks above, your phone is likely not compatible.",
+        faq_a1_3: "If it still does not work, check whether your device software is up to date: on Samsung phones, make sure you are running One UI 8.5 or higher (on 8.0 and lower, use the Wireless debugging activation explained in the question below); on other brands, ensure the system is updated to the latest version.",
+        faq_a1_4: "If it still does not work, see the Wireless debugging activation below before concluding that your phone is not compatible.",
+        faq_q3: "Miidia shows the red \"not compatible\" card. Can it be fixed?",
+        faq_a3_1: "On most phones with Android 11 or newer, yes. Starting with version 1.16.0, tap the red card to open the Wireless debugging activation: Miidia completes the activation by itself, with no computer and no other apps.",
+        faq_a3_wifi: "The phone must be connected to any Wi-Fi network.",
+        faq_a3_steps: "There are 3 steps, each with a short video in the app: turn on Developer options, pair Miidia (only once) and tap Activate.",
+        faq_a3_off: "Once activated, you can turn Wireless debugging off.",
+        faq_a3_2: "If you are on an older version, download the latest one with the download button above and install it over the current one. If the card is still red after the activation, the phone is not compatible.",
         faq_q2: "What does the app collect from my phone?",
         faq_a2: "Only technical device data (brand, model, Android and system version), used to map compatible phones and to make new app versions compatible with your device available. We do not collect personal data, accounts or history.",
         footer_sub: "Media browser for Android Auto · Português · English · Español"
@@ -1367,13 +1419,17 @@
         comp_sub: "Consulta los requisitos y dispositivos verificados antes de realizar la instalación.",
         c1_b: "✅ Totalmente Compatible",
         c1_t: "Samsung con One UI 8.5+",
-        c1_d: "Ampliamente probado y verificado en dispositivos Samsung actualizados con One UI 8.5 o superior.",
-        c2_b: "❌ Incompatible",
-        c2_t: "Samsung con One UI 8.0 o inferior",
-        c2_d: "La aplicación no funciona en dispositivos Samsung con One UI 8.0 o versiones anteriores.",
+        c1_d: "Activación automática en la primera apertura (botón Activar).",
+        c2_b: "✅ Compatible con activación vía ADB",
+        c2_t: "Xiaomi / Redmi / POCO y Motorola",
+        c2_d: "Probado con la Activación por Depuración inalámbrica (Android 11+), hecha en la propia app, sin computadora.",
+        c2_link: "Más detalles en el FAQ: Miidia muestra la tarjeta roja de incompatible. ¿Tiene solución?",
         c3_b: "⚠️ No Homologado · Prueba Gratis (7 Días)",
-        c3_t: "Otras Marcas Android",
-        c3_d: "No probado oficialmente en otros fabricantes (sin garantía previa de funcionamiento), pero puede instalarse y probarse siguiendo el mismo proceso de instalación.",
+        c3_t: "Samsung con One UI 8.0 o inferior y otras marcas",
+        c3_d: "Prueba gratis: si aparece la tarjeta roja, usa la Activación por Depuración inalámbrica (Android 11+).",
+        c4_b: "❌ Incompatible",
+        c4_t: "Android 10 o inferior",
+        c4_d: "La activación vía ADB requiere Android 11 o más reciente.",
         inst_title: "Guía Visual Completa de Instalación (15 Pasos)",
         inst_sub: "No necesitas ordenador, ADB, Shizuku ni Root. Sigue con atención los 15 pasos ilustrados a continuación (¡toma menos de 1 minuto!):",
         ph1_badge: "Parte 1 · Pasos 1 a 6",
@@ -1416,8 +1472,14 @@
         faq_q1: "Completé la instalación, pero Miidia no apareció en el Android Auto de mi coche. ¿Qué debo hacer?",
         faq_a1_1: "Abre Android Auto en tu móvil y busca la opción \"Personalizar acceso rápido\" (Personalizar iniciador). Si Miidia aparece en la lista, actívalo y vuelve a conectar al coche.",
         faq_a1_2: "Si no aparece en la lista, desinstala por completo la aplicación del móvil y vuelve a instalarla siguiendo el proceso de instalación paso a paso (Pasos 1 a 15) con precaución y atención a los detalles.",
-        faq_a1_3: "Si aun así no funciona, comprueba que tu dispositivo esté actualizado: en móviles Samsung, asegúrate de usar One UI 8.5 o superior (no funciona en 8.0 o inferior); en otras marcas, asegúrate de tener la última actualización del sistema.",
-        faq_a1_4: "Si sigue sin funcionar tras todas las comprobaciones anteriores, es probable que tu teléfono no sea compatible.",
+        faq_a1_3: "Si aun así no funciona, comprueba que tu dispositivo esté actualizado: en móviles Samsung, asegúrate de usar One UI 8.5 o superior (en 8.0 o inferior, usa la activación por Depuración inalámbrica, explicada en la pregunta de abajo); en otras marcas, asegúrate de tener la última actualización del sistema.",
+        faq_a1_4: "Si sigue sin funcionar, consulta abajo la activación por Depuración inalámbrica antes de concluir que tu teléfono no es compatible.",
+        faq_q3: "Miidia muestra la tarjeta roja de incompatible. ¿Tiene solución?",
+        faq_a3_1: "En la mayoría de los celulares con Android 11 o más reciente, sí. A partir de la versión 1.16.0, toca la tarjeta roja para abrir la Activación por Depuración inalámbrica: el propio Miidia completa la activación, sin computadora y sin otras apps.",
+        faq_a3_wifi: "El celular debe estar conectado a cualquier red Wi-Fi.",
+        faq_a3_steps: "Son 3 pasos, cada uno con un video corto en la app: activar las Opciones de desarrollador, vincular Miidia (solo una vez) y tocar Activar.",
+        faq_a3_off: "Una vez activado, puedes desactivar la Depuración inalámbrica.",
+        faq_a3_2: "Si tienes una versión anterior, descarga la más reciente con el botón de descarga de arriba e instálala encima. Si la tarjeta sigue roja después de la activación, el celular no es compatible.",
         faq_q2: "¿Qué recopila la app de mi celular?",
         faq_a2: "Solo datos técnicos del dispositivo (marca, modelo, versión de Android y del sistema), usados para mapear los celulares compatibles y ofrecer nuevas versiones de la app compatibles con tu dispositivo. No recopilamos datos personales, cuentas ni historiales.",
         footer_sub: "Navegador multimedia para Android Auto · Português · English · Español"

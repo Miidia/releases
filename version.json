@@ -1,6 +1,6 @@
 {
-  "versionCode": 36,
-  "versionName": "1.15.0",
-  "apkUrl": "https://github.com/Miidia/releases/releases/download/v1.15.0/miidia.apk",
-  "notes": "Versão 1.15.0 — Compra da licença via Pix no app e aviso de novas versões disponíveis compatíveis com seu dispositivo."
+  "versionCode": 39,
+  "versionName": "1.16.0",
+  "apkUrl": "https://github.com/Miidia/releases/releases/download/v1.16.0/miidia.apk",
+  "notes": "Versão 1.16.0 — Inclusão da ativação do app via ADB (Depuração sem fio) para dispositivos não compatíveis."
 }
