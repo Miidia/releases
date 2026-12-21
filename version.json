@@ -1,6 +1,6 @@
 {
-  "versionCode": 39,
-  "versionName": "1.16.0",
-  "apkUrl": "https://github.com/Miidia/releases/releases/download/v1.16.0/miidia.apk",
-  "notes": "Versão 1.16.0 — Inclusão da ativação do app via ADB (Depuração sem fio) para dispositivos não compatíveis."
+  "versionCode": 40,
+  "versionName": "1.16.1",
+  "apkUrl": "https://github.com/Miidia/releases/releases/download/v1.16.1/miidia.apk",
+  "notes": "Versão 1.16.1 — Ativação pelo ADB (Depuração sem fio) para celulares não compatíveis. Instalação agora conta com um assistente passo a passo para facilitar. Tela de compra simplificada"
 }
