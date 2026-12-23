@@ -1,6 +1,6 @@
 {
-  "versionCode": 40,
-  "versionName": "1.16.1",
-  "apkUrl": "https://github.com/Miidia/releases/releases/download/v1.16.1/miidia.apk",
-  "notes": "Versão 1.16.1 — Ativação pelo ADB (Depuração sem fio) para celulares não compatíveis. Instalação agora conta com um assistente passo a passo para facilitar. Tela de compra simplificada"
+  "versionCode": 45,
+  "versionName": "1.16.2",
+  "apkUrl": "https://github.com/Miidia/releases/releases/download/v1.16.2/miidia.apk",
+  "notes": "Versão 1.16.2\n\n• Novo botão Limpar na tela de digitação do carro\n• Melhorias no uso do microfone para melhor experiência\n• Aviso na tela do carro quando o microfone precisar de autorização no celular\n• Sino de notificações mais visível no app"
 }
